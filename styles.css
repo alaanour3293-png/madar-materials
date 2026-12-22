@@ -205,3 +205,12 @@ textarea{min-height:64px;resize:vertical}
   .print-doc{border:0;border-radius:0;padding:0;max-width:none}
   @page{size:A4;margin:14mm}
 }
+
+/* narrow phones: the items table must fit 390px without clipping */
+@media (max-width:560px){
+  table{min-width:0}
+  th,td{padding:8px 6px;font-size:.78rem}
+  th{font-size:.68rem}
+  th:first-child,td:first-child{white-space:normal}
+  .table-wrap{border-radius:11px}
+}
